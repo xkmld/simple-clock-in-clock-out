@@ -1,8 +1,17 @@
+#include <ctime>
+
 class Worker {
 	private:
-		int	id;
+		bool	working;
+		time_t	timestamp_start;
+		time_t	timestamp_end;
 
 	public:
-		int	getId();
-
+		bool	isWorking();
+		time_t	getTimeStart();
+		time_t	getTimeEnd();
+		void	setTimeStart();
+		void	setTimeEnd();
+		Worker();
+		~Worker();
 };
