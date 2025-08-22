@@ -39,6 +39,7 @@ x@debian:~/simple-clock-in-clock-out$
 
 ## Existing problems
 - EOF
+- Makefile relink
 
 ## Useful info used to do the project
 ```bash
