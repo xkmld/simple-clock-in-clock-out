@@ -1,7 +1,7 @@
-all: mini-punch-record
-	c++ *.cpp *.hpp -o mini-punch-record
+all: 
+	c++ *.cpp *.hpp -o clockinclockout
 
 fclean:
-	rm -rf mini-punch-record
+	rm -rf clockinclockout
 
 .PHONY: all fclean
